@@ -1,0 +1,20 @@
+INTRODUÇÃO:
+- Herança é um dos mecanismos fundamentais para as linguagens que suportam o POO;
+- Herança é o mecanismo que possibilita a criação de novas classes a partir de uma já existente;
+- Herança é utilizada como forma de reutilizar os atributos e métodos de classes ja definidas;
+- Sempre envolve 2 elementos -> uma superclasse(mãe) e subclasses(filhas);
+    -classes criadas com o qualificador FINAL não podem ser estendidas, ou seja,
+    não podem ser reutilizadas;
+
+- Quais os beneficios?
+    -Eliminar códigos duplicados;
+    - Facilidade na manutenção do código;
+    - A herança permite que todas as classes agrupadas sob um supertipo tenham os métodos herdados;
+    - Aplicar POLIMORFISMO;
+
+COMANDO EXTENDS:
+
+[encapsulamento] [abstract | final] class <subclasse> extends <superclasse>
+ex: public class MinhaClasse extends Cliente {}
+
+***Para saber se uma classe estende de outra classe, aplique o teste É-UM;

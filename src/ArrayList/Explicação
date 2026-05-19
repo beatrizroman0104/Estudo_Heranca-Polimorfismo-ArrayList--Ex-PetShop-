@@ -1,0 +1,13 @@
+ArrayList: ideal para esquisa randômica.
+LinkedList: ideal para pesquisa sequencial.
+
+Métodos:
+add(objeto) - adiciona ao fim do ArrayList
+clear(): Remove todos;
+contains(objeto): Retorna true se tiver o elemento especificado;
+get(índice): retorna o elemento no índice;
+indexOff(objeto): Retorna o índice da primeira ocorrência do elemento especificado em ArrayList;
+remove(índice): Remove a primeira ocorrência do valor especificado;
+remove(objeto): Remove o elemento especificado;
+size(): Retorna o numero de elementos armazenados;
+TrimToSize(): Reduz a caacidade de ArrayList de acordo com o número de elementos atual;

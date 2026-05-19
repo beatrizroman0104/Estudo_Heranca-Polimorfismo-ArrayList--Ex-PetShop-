@@ -1,0 +1,21 @@
+"Progamar no geral ao invés do específico"
+
+- Capacidade de tratar objetos criados a partir das classes específicas como objetos de
+uma classe genérica;
+- Facilita a manutenção das classes;
+
+- Uma variável de referência pode ser declarada como um tipo de classe ou um
+tipo de interface;
+- Se a variável for de um tipo de interface, ela pode referenciar qualquer objeto
+de qualquer classe que implemente a interface;
+
+-> Sobrescrita de métodos (override) - polimorfismo em tempo de execução (runtime)
+-> Sobrecarga de métodos (overload) - polimorfismo em tempo de compilação (compile-time)
+-> A variável de referencia tem um tipo;
+-> O objeto real pode ser de uma subclasse;
+
+Métodos da classe OBJECT ->
+- equals(Object o)
+- getClass()
+- hasCode()
+- toString()
